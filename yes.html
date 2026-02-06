@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>She Said Yes 💘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="explosion"></div>
+
+<div class="container">
+    <h1 style="font-size:3.5rem;">YEY! 🥰</h1>
+
+    <div class="big-heart">❤️</div>
+
+    <h2 class="big-text">
+        YAHAYA NIMO UY AKO IMOHA KA DATE  
+        <br>
+        LABYOUU 💖💖💖
+    </h2>
+
+    <p class="subtitle">Happy Valentine’s Day Loveeee 💐</p>
+</div>
+
+<script>
+    const explosion = document.getElementById("explosion");
+
+    for (let i = 0; i < 40; i++) {
+        const heart = document.createElement("span");
+        heart.textContent = "💖";
+
+        heart.style.left = "50%";
+        heart.style.top = "50%";
+
+        heart.style.setProperty("--x", `${(Math.random()-0.5)*300}px`);
+        heart.style.setProperty("--y", `${(Math.random()-0.5)*300}px`);
+
+        explosion.appendChild(heart);
+        setTimeout(() => heart.remove(), 2000);
+    }
+</script>
+
+</body>
+</html>
